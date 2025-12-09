@@ -1,6 +1,6 @@
-class Program
+class Program_1
 {
-    static void Main()
+    static void Main_1()
     {
             var smallObj = new byte[100];
             Console.WriteLine($"small objects are created SOH: {GC.GetGeneration(smallObj)}");
@@ -10,4 +10,5 @@ class Program
 
     }
 }
+
 
